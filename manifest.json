@@ -1,0 +1,8 @@
+{
+  "name": "مصحف النور",
+  "short_name": "المصحف",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#d4af37"
+}
